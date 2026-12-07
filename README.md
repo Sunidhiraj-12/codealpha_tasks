@@ -1,54 +1,29 @@
-# Amazon Product Review Sentiment Analysis
+# Diwali Sales Analysis Dashboard
 
-## Project Overview
-This project performs Sentiment Analysis on Amazon product reviews to understand customer opinions, ratings, and emotions using Python and Natural Language Processing (NLP).
+## Files
+- `app.py` — Streamlit dashboard
+- `Diwali_Sales_Data.csv` — source dataset
+- `requirements.txt` — required Python packages
 
-## Objectives
-- Analyze customer reviews.
-- Classify reviews into Positive, Negative, and Neutral sentiments.
-- Identify dominant customer emotions.
-- Analyze product ratings and categories.
-- Visualize customer feedback through an interactive dashboard.
+## Run locally
 
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- NLP
-- NRCLex
-- Streamlit
-- Plotly
-- Jupyter Notebook
+1. Extract this ZIP folder.
+2. Open Command Prompt or Anaconda Prompt in the extracted folder.
+3. Install dependencies:
 
-## Dashboard Features
-- Key Performance Indicators (KPIs)
-- Sentiment Distribution
-- Customer Emotion Analysis
-- Product Rating Analysis
-- Product Category Analysis
-- Interactive Filters
-- Customer Review Search
+   `pip install -r requirements.txt`
 
-## Project Files
-- `Sentiment_Analysis.ipynb` – Data analysis and sentiment analysis.
-- `amazon_sentiment_analysis.csv` – Processed dataset.
-- `app.py` – Streamlit dashboard application.
+4. Run the dashboard:
 
-## How to Run the Project
+   `streamlit run app.py`
 
-Install the required libraries:
+The dashboard opens in your browser. The default dataset is included, so no separate upload is required.
 
-```bash
-pip install -r requirements.txt
-```
+## Data preparation
+The app follows the notebook's cleaning steps:
+- Drops `Status` and `unnamed1` columns when present
+- Removes duplicate rows
+- Converts `Amount` to numeric
+- Removes rows with missing `Amount`
 
-Run the dashboard:
-
-```bash
-streamlit run app.py
-```
-
-## Conclusion
-This project helps understand customer satisfaction, purchasing opinions, and emotional responses through Amazon product reviews and interactive visualizations.
+Sidebar filters let you explore the dashboard by gender, age group, state, zone, occupation, and product category.

@@ -1,9 +1,3 @@
 streamlit
 pandas
-numpy
-matplotlib
-seaborn
 plotly
-nrclex
-textblob
-nltk
